@@ -4,6 +4,6 @@
     "tailwindcss": "^4.1.18"
   },
   "scripts": {
-    "al":"@tailwindcss/-i ./src/input.css -o ./src/output.css --watch"
+    "al": "@tailwindcss/-i ./src/input.css -o ./src/output.css --watch"
   }
 }
